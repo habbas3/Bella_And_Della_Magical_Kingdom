@@ -1,0 +1,54 @@
+Build a beautiful, fully functional, mobile-first children's web app called "Bella & Della's Magical Kingdom." This is a personalized gift from their Daddy to his two daughters, Bella (age 5) and Della (age 3).
+
+**Design and visual experience**
+
+Create an immersive interactive storybook world with original illustrations, rich colors, magical castles, rainbows, forests, flowers, stars and expressive animals. Avoid making it look like a conventional website with generic cards and menus. The main navigation should be an illustrated kingdom map with interactive locations.
+
+Use large characters, large touch targets, smooth animations, cheerful sound effects and spoken instructions. The entire experience must be usable by a three-year-old who cannot read independently.
+
+**Player profiles**
+
+Include three modes:
+- Bella, with age-appropriate activities for a five-year-old.
+- Della, with simpler activities for a three-year-old.
+- Sister Mode, with cooperative activities for both girls.
+
+Allow each girl to customize her own princess character. Maintain individual progress and shared kingdom progress.
+
+**Interactive locations**
+
+1. Learning Garden: counting, letters, shapes, colors, patterns and age-appropriate mathematics.
+2. Animal Nursery: adopt, feed, wash and care for animated animals.
+3. Dress-Up Studio: customize princesses with outfits, crowns, hairstyles and accessories.
+4. Puzzle Island: playable jigsaw puzzles, memory matching and hidden-object games.
+5. Rainbow Art Studio: interactive coloring pages, free drawing, stickers and saving artwork.
+6. Daily Magic Missions: toothbrushing timer, getting dressed, tidying toys and bedtime routines, with parent-confirmed completion.
+7. Moonlight Story Room: interactive narrated adventures starring Bella and Della, with meaningful choices.
+8. Shared Castle: unlock and place decorations using stars earned through activities.
+
+**Sister Mode**
+
+Create cooperative missions where each daughter completes age-appropriate challenges in turn. Both contribute toward the same objective and receive encouragement. Avoid competition, negative scoring, lost rewards or punishments.
+
+**Personalization and rewards**
+
+Include encouraging messages that address each daughter by name. Add a special treasure chest containing a loving message from Daddy to both girls.
+
+Use stars to unlock cosmetic decorations, outfits and accessories. Do not include purchases, advertisements, gambling mechanics, streak penalties or pressure to continue playing.
+
+**Parent controls**
+
+Include a separate parent area for adjusting difficulty, sound settings, session reminders and daily routines. Allow parents to reset progress with confirmation.
+
+**Technical requirements**
+
+- Fully responsive on phones, tablets and desktop.
+- Support touch interactions without requiring a keyboard.
+- Store progress locally on the device.
+- No mandatory registration, backend accounts or personal data collection.
+- Use original, locally bundled graphical assets and SVG illustrations.
+- Include optional speech narration with a mute control and a visual fallback.
+- Ensure all games and buttons are genuinely functional, not placeholder demonstrations.
+- Test mobile navigation, game logic, progress persistence and cooperative gameplay.
+
+Build the application incrementally, prioritizing a polished kingdom map, player selection, learning games, animal nursery and shared castle before expanding the remaining areas. Maintain a consistent visual style throughout.

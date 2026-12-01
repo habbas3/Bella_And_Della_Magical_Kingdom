@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Bella & Della's Magical Kingdom"
+description = "A personalized, mobile-first interactive storybook kingdom for two sisters, Bella (5) and Della (3). An illustrated kingdom map leads to learning games, an animal nursery, dress-up, puzzles, art, daily routines, narrated stories and a shared castle. Progress is stored locally on the device. No backend or accounts."
+version = "1.0.0"
+id = "artifacts/magical-kingdom"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 18526
+
+[services.development]
+run = "pnpm --filter @workspace/magical-kingdom run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/magical-kingdom", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/magical-kingdom/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "18526"
+BASE_PATH = "/"
