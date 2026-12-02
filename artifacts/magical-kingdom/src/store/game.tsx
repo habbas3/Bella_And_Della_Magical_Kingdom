@@ -2,8 +2,10 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useRef, use
 import type { GameState, Girl, Player, Princess } from './types';
 import { configureSpeech } from '@/lib/speech';
 import { setSoundMuted } from '@/lib/sound';
+import { readItem, writeItem } from '@/lib/storage';
 
-const KEY = 'bella-della-kingdom-v1';
+export const STORAGE_KEY = 'bella-della-kingdom-v1';
+const KEY = STORAGE_KEY;
 
 export const DEFAULT_MESSAGE =
   'My dearest Bella and Della, you are the brightest stars in my whole sky. Bella, your big brave heart and clever questions make every day an adventure. Della, your giggles and giant hugs make the whole kingdom sparkle. Be kind to each other, hold hands, and always remember: no matter where you go, Daddy loves you more than all the stars, all the moons, and all the rainbows put together. Love, Daddy.';
@@ -60,7 +62,7 @@ export function freshState(): GameState {
 
 function load(): GameState {
   try {
-    const raw = localStorage.getItem(KEY);
+    const raw = readItem(KEY);
     if (!raw) return freshState();
     const parsed = { ...freshState(), ...JSON.parse(raw) } as GameState;
     if (parsed.missionDay !== today()) {
@@ -96,11 +98,7 @@ export function GameProvider({ children }: { children: ReactNode }) {
   const counter = useRef(0);
 
   useEffect(() => {
-    try {
-      localStorage.setItem(KEY, JSON.stringify(state));
-    } catch {
-      /* storage full: keep playing in memory */
-    }
+    writeItem(KEY, JSON.stringify(state));
   }, [state]);
 
   useEffect(() => {

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff9fb4"/>
+      <stop offset="0.55" stop-color="#ffc9a8"/>
+      <stop offset="1" stop-color="#ffe7c2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#sky)"/>
+  <!-- rainbow -->
+  <g fill="none" stroke-width="44" stroke-linecap="round">
+    <path d="M150 760 A362 362 0 0 1 874 760" stroke="#f2577a"/>
+    <path d="M194 760 A318 318 0 0 1 830 760" stroke="#fbbf3c"/>
+    <path d="M238 760 A274 274 0 0 1 786 760" stroke="#18a999"/>
+    <path d="M282 760 A230 230 0 0 1 742 760" stroke="#a78bfa"/>
+  </g>
+  <!-- hill -->
+  <path d="M0 800 Q260 690 512 760 T1024 780 V1024 H0Z" fill="#7fd6a0" stroke="#3a1d47" stroke-width="18"/>
+  <!-- castle -->
+  <g stroke="#3a1d47" stroke-width="18" stroke-linejoin="round">
+    <rect x="330" y="520" width="364" height="300" rx="10" fill="#fbe3f0"/>
+    <rect x="290" y="470" width="110" height="350" rx="10" fill="#fbe3f0"/>
+    <rect x="624" y="470" width="110" height="350" rx="10" fill="#fbe3f0"/>
+    <path d="M280 480 L345 360 L410 480Z" fill="#f2577a"/>
+    <path d="M614 480 L679 360 L744 480Z" fill="#18a999"/>
+    <rect x="452" y="430" width="120" height="150" rx="10" fill="#fbe3f0"/>
+    <path d="M440 440 L512 300 L584 440Z" fill="#a78bfa"/>
+    <path d="M462 820 V720 A50 50 0 0 1 562 720 V820Z" fill="#b07aa8"/>
+    <rect x="325" y="560" width="40" height="56" rx="20" fill="#fbbf3c"/>
+    <rect x="659" y="560" width="40" height="56" rx="20" fill="#fbbf3c"/>
+    <rect x="492" y="480" width="40" height="56" rx="20" fill="#fbbf3c"/>
+  </g>
+  <!-- star with smile -->
+  <g transform="translate(512 190)">
+    <path d="M0 -120 L35 -40 L122 -36 L55 20 L76 106 L0 60 L-76 106 L-55 20 L-122 -36 L-35 -40Z" fill="#fbbf3c" stroke="#3a1d47" stroke-width="16" stroke-linejoin="round"/>
+    <circle cx="-24" cy="0" r="10" fill="#3a1d47"/>
+    <circle cx="24" cy="0" r="10" fill="#3a1d47"/>
+    <path d="M-24 28 Q0 50 24 28" fill="none" stroke="#3a1d47" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <g fill="#fffaf2">
+    <path d="M170 220 l10 26 26 10 -26 10 -10 26 -10 -26 -26 -10 26 -10z"/>
+    <path d="M850 300 l8 20 20 8 -20 8 -8 20 -8 -20 -20 -8 20 -8z"/>
+    <path d="M830 130 l6 15 15 6 -15 6 -6 15 -6 -15 -15 -6 15 -6z"/>
+  </g>
+</svg>

@@ -18,6 +18,38 @@ function ac(): AudioContext | null {
   return ctx;
 }
 
+/*
+ * iOS (Safari and the app's WKWebView) only lets audio start from a user
+ * gesture. Unlock the audio context on the very first touch by playing a
+ * silent buffer, and wake it again when the app returns from the background.
+ */
+export function unlockAudio() {
+  const a = ac();
+  if (!a) return;
+  try {
+    const b = a.createBuffer(1, 1, 22050);
+    const src = a.createBufferSource();
+    src.buffer = b;
+    src.connect(a.destination);
+    src.start(0);
+  } catch {
+    /* nothing to unlock */
+  }
+}
+
+if (typeof window !== 'undefined') {
+  const firstTouch = () => {
+    unlockAudio();
+    window.removeEventListener('pointerdown', firstTouch, true);
+    window.removeEventListener('touchend', firstTouch, true);
+  };
+  window.addEventListener('pointerdown', firstTouch, true);
+  window.addEventListener('touchend', firstTouch, true);
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible' && ctx && ctx.state !== 'running') void ctx.resume();
+  });
+}
+
 function tone(
   freq: number,
   dur: number,
